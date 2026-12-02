@@ -1,0 +1,2 @@
+[env]
+GPUI_FXC_PATH = { value = "tools/fxc.exe", relative = true }
